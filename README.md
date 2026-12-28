@@ -27,6 +27,7 @@ I extended the agent so two visitors can open the **same URL** and see different
 
 - **[Ariadne](https://github.com/Madan2248c/ariadne)** gives coding agents tools to find definitions, trace callers, and follow call paths through a codebase using MCP.
 - **[Shellock](https://github.com/Madan2248c/shellock)** lets developers encrypt and decrypt configuration files like `.env` from the command line or a Python script.
+- **[PrivacyLens](https://github.com/Madan2248c/privacylens)** provides Python and TypeScript SDKs that replace personal data in LLM prompts with placeholders and restore the original values in responses.
 
 **Tools I use** · Python, TypeScript, SQL, AWS, HubSpot, Meta Ads, Google Analytics
 
