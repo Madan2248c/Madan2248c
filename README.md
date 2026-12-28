@@ -1,35 +1,44 @@
 # Hi, I'm Madan 👋
 
-I'm Boddu Madan Gopal, a **GTM Engineer at Fello**. I build tools that help sales and marketing teams decide where to spend, which accounts to pursue, and what to say next.
+I'm Boddu Madan Gopal, a **GTM Engineer at Fello**. I build AI agents for sales and marketing teams and evaluation pipelines for LLM applications. My projects range from allocating ad spend to masking personal data in LLM prompts.
 
-[LinkedIn](https://www.linkedin.com/in/madan-gopal-35a9a4250/) · [Email](mailto:madangopalboddu123@gmail.com) · [Public projects](#public-projects)
+[LinkedIn](https://www.linkedin.com/in/madan-gopal-35a9a4250/) · [Email](mailto:madangopalboddu123@gmail.com) · [Public projects](#public-projects) · [Research](#research)
 
 ## What I'm building at Fello
 
-I built a Meta Ads agent that allocates budgets and picks winning ads. By looking at performance hour by hour, we found periods when we could pause ads without losing leads. The agent now handles that scheduling automatically. We **cut cost per click by 50%** and reduced total spend.
+The Meta Ads agent I built **cut cost per click by 50%** and reduced spend without lowering lead volume. It shifts budget to top-performing ads and uses hourly performance data to decide when to pause and resume them.
 
-I extended the agent so two visitors can open the **same URL** and see different landing pages. Each page follows Fello's brand guidelines and matches the ad that brought the visitor there.
+I extended the agent to generate landing pages from Fello's brand kit. Two people can visit the **same URL** and see different pages based on the ads they clicked.
 
-- **REX** brings together data from six marketing platforms. Teams can ask questions about the customer journey, get real-time alerts, and see why REX recommends a fix.
-- I track **20+ buying signals** in real estate, including leadership changes, CRM migrations, and agents switching teams.
-- **ContentOS** generates and schedules social posts, blog articles, and marketing emails.
+- **REX** answers questions about the customer journey using data from six platforms, including HubSpot, Google Analytics and Meta Ads. It flags anomalies in real time and explains its recommendations.
+- I built a system that tracks **20+ buying signals** for real estate teams, including leadership changes, CRM migrations and agents switching teams.
+- **ContentOS** generates and schedules social posts, blog articles and marketing emails.
 
 ## Sales tools and AI evaluation
 
 | Project | What I built |
 | --- | --- |
-| **Zoe** · SurveySparrow | A Chrome extension that scores prospects for fit and outreach priority, then drafts LinkedIn and Gmail messages around events like promotions and new initiatives. |
-| **Sparrow Evals** · SurveySparrow | Evaluation pipelines and custom metrics that helped teams across five products catch hallucinations and improve prompts. |
-| **LEPA** | An account research tool that connects anonymous website visits to likely companies, maps buying committees, and sends account insights and suggested next steps to HubSpot. |
-| **Meeting Master** | A sales copilot that suggests responses to objections during live sales calls, then summarizes commitments, owners, and deadlines. |
+| **Sparrow Evals** · SurveySparrow | I built LLM-as-a-judge pipelines and designed custom metrics for **five products**. Teams used the results to spot hallucinations and refine prompts. |
+| **Zoe** · SurveySparrow | A Chrome extension that scores prospects and drafts outreach in LinkedIn and Gmail. Reply rates increased when we tailored messages to OCEAN and DISC profiles, posts, company mentions, promotions and new initiatives. |
+| **LEPA** | An account research tool that matches anonymous visits to likely companies, scores buying intent, maps buying committees and syncs recommendations to HubSpot. |
+| **Meeting Master** | A live sales copilot that suggests responses to objections, then summarizes commitments, owners and deadlines. |
 
 ## Public projects
 
-- **[Ariadne](https://github.com/Madan2248c/ariadne)** gives coding agents tools to find definitions, trace callers, and follow call paths through a codebase using MCP.
-- **[Shellock](https://github.com/Madan2248c/shellock)** lets developers encrypt and decrypt configuration files like `.env` from the command line or a Python script.
-- **[PrivacyLens](https://github.com/Madan2248c/privacylens)** provides Python and TypeScript SDKs that replace personal data in LLM prompts with placeholders and restore the original values in responses.
+- **[PrivacyLens](https://github.com/Madan2248c/privacylens)** masks personal data before prompts reach an LLM provider and restores the original values in responses. I published SDKs for Python and TypeScript.
+- **[Ariadne](https://github.com/Madan2248c/ariadne)** gives coding agents MCP tools to find definitions, trace callers and follow call paths through a codebase.
+- **[Shellock](https://github.com/Madan2248c/shellock)** encrypts and decrypts configuration files like `.env` from the command line or a Python script.
 
-**Tools I use** · Python, TypeScript, SQL, AWS, HubSpot, Meta Ads, Google Analytics
+## Research
+
+I studied how much reasoning ability smaller models could retain from Llama 3 70B. I trained two 3.8B Phi-3-mini models using reasoning traces and reinforcement learning. On LogiQA, the student scored **57%** against the teacher's **60%**. On a separate emotion classification task, reasoning traces improved accuracy from **64% to 74%**.
+
+I've co-authored four papers, including these two on machine learning and NLP.
+
+- [Real-Time News Aggregation and Sentiment Analysis Using Web Scraping and Firebase Integration](https://doi.org/10.1109/ICISC65841.2025.11187561) · First author · IEEE ICISC, 2025
+- [Clustering-Based Linear Regression](https://doi.org/10.1007/978-981-96-5754-4_21) · Second author · Springer, 2025
+
+**Tools I use** · Python, TypeScript, SQL, PyTorch, Hugging Face, AWS, Pinecone, HubSpot, Meta Ads and Google Analytics
 
 ---
 
