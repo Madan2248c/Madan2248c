@@ -1,19 +1,35 @@
-# 💫 About Me:
-🔭 I’m currently working on Browser Extensions and GANs<br><br>💬 Ask me about Flutter and Node js<br><br>📫 How to reach me madangopalboddu123@gmail.com
+# Hi, I'm Madan 👋
 
+I'm Boddu Madan Gopal, a **GTM Engineer at Fello**. I build tools that help sales and marketing teams decide where to spend, which accounts to pursue, and what to say next.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/madan9801) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/m_a_da_n_/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/madan-gopal-35a9a4250/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/Madan2248?t=13_XtTr9g-JnKoSMKVTx4A&s=09) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@MadanGopal-kn6uh) 
+[LinkedIn](https://www.linkedin.com/in/madan-gopal-35a9a4250/) · [Email](mailto:madangopalboddu123@gmail.com) · [Public projects](#public-projects)
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Madan2248c&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Madan2248c&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Madan2248c&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## What I'm building at Fello
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Madan2248c&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+I built a Meta Ads agent that allocates budgets and picks winning ads. By looking at performance hour by hour, we found periods when we could pause ads without losing leads. The agent now handles that scheduling automatically. We **cut cost per click by 50%** and reduced total spend.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I extended the agent so two visitors can open the **same URL** and see different landing pages. Each page follows Fello's brand guidelines and matches the ad that brought the visitor there.
+
+- **REX** brings together data from six marketing platforms. Teams can ask questions about the customer journey, get real-time alerts, and see why REX recommends a fix.
+- I track **20+ buying signals** in real estate, including leadership changes, CRM migrations, and agents switching teams.
+- **ContentOS** generates and schedules social posts, blog articles, and marketing emails.
+
+## Sales tools and AI evaluation
+
+| Project | What I built |
+| --- | --- |
+| **Zoe** · SurveySparrow | A Chrome extension that scores prospects for fit and outreach priority, then drafts LinkedIn and Gmail messages around events like promotions and new initiatives. |
+| **Sparrow Evals** · SurveySparrow | Evaluation pipelines and custom metrics that helped teams across five products catch hallucinations and improve prompts. |
+| **LEPA** | An account research tool that connects anonymous website visits to likely companies, maps buying committees, and sends account insights and suggested next steps to HubSpot. |
+| **Meeting Master** | A sales copilot that suggests responses to objections during live sales calls, then summarizes commitments, owners, and deadlines. |
+
+## Public projects
+
+- **[Ariadne](https://github.com/Madan2248c/ariadne)** gives coding agents tools to find definitions, trace callers, and follow call paths through a codebase using MCP.
+- **[LLM Usage](https://github.com/Madan2248c/llm-usage-extension)** is a Chrome extension that shows Claude and ChatGPT usage limits and reset times in one popup.
+
+**Tools I use** · Python, TypeScript, SQL, AWS, HubSpot, Meta Ads, Google Analytics
+
+---
+
+Also on [X](https://x.com/Madan2248), [Instagram](https://www.instagram.com/m_a_da_n_/), and [YouTube](https://www.youtube.com/@MadanGopal-kn6uh).
