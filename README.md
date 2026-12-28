@@ -26,7 +26,7 @@ I extended the agent so two visitors can open the **same URL** and see different
 ## Public projects
 
 - **[Ariadne](https://github.com/Madan2248c/ariadne)** gives coding agents tools to find definitions, trace callers, and follow call paths through a codebase using MCP.
-- **[LLM Usage](https://github.com/Madan2248c/llm-usage-extension)** is a Chrome extension that shows Claude and ChatGPT usage limits and reset times in one popup.
+- **[Shellock](https://github.com/Madan2248c/shellock)** lets developers encrypt and decrypt configuration files like `.env` from the command line or a Python script.
 
 **Tools I use** · Python, TypeScript, SQL, AWS, HubSpot, Meta Ads, Google Analytics
 
